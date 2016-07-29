@@ -123,5 +123,36 @@ In the following examples, we assume that both communications partners run the l
 |                           | <<<<                |Message-R2 from liblwm2m indicating that message has already been received.|
 |liblwm2m realizes Message1 has been received |   |                         | 
 
+# 5. About Lawful Intercept
+
+There is an ongoing discussion about the need to provide Lawful Intercept capabilities to networked communication systems. In Amateur Radio, encrypted transmissions are completely outlawed.
+
+This discussion has been led by politicians such as Clinton, Cameron and Putin, which implies that it is a worldwide concern. The Indian and other governments have demanded and received decryption of Blackberry messages.
+
+In the opinion of the author it is completely wrong to covertly weaken cryptographic standards as the U.S. government has been doing repeatedly in the past (Crypto AG, Dual_EC_DRBG). Weakening of cryptography threatens economies in almost all developed nations, because they depend on confidential and secure electronic business transactions in most economic sectors. Many sectors, not just finance, require confidential communications and secure computer systems.
+
+Rather, non-covert ways of disclosing keys to the governments with legitimate interest should be established. In the following some solutions to the problem are discussed:
+
+## 5.1 Out Of Band Key Disclosure
+
+In many cases it would be appropriate for private users to simply send their cipher keys to the national police agency in a postal letter. 
+
+## 5.2 Key Disclosure By Public Key
+
+In this case the national police agency would create a public key NP_PubKey and publish this key widely. Developers of encrypted communication software and devices will encipher the secret keys with NP_PubKey 
+
+SK_E = RSA( NP_PubKey, SymmetricSessionKey)
+
+and include SK_E into the data stream. This allows the national police agency to look into the data stream and detect any illegal activity. The data stream will still be protected against other governments and criminal actors.
+
+In case source and destination of a communications link are in country A and B, the following would be added to data stream:
+
+SK_E_A = RSA( NP_PubKey[A], SymmetricSessionKey)
+SK_E_B = RSA( NP_PubKey[B], SymmetricSessionKey)
+
+This allows the security forces of countries A and B to decrypt the communications and thwart potentially illegal and/or terrorist activity. Commercial secrets are still protected against more than 100 other governments and criminal actors who perform electronic reconnaissance.
+
+
+
 
 
