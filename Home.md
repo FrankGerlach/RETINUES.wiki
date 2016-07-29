@@ -101,15 +101,19 @@ In the following examples, we assume that both communications partners run the l
 | Message-1 is lost, liblwm2m initiates a retransmission|  |                |
 | Message-1-2	            | >>>>                |                         |
 |                           | <<<<                | Message-R (containing successful response from target liblwm2m)|
-
-
-Communications Partner A	Direction	Communications Partner B
-	
- 	
-Message-1-2	>>>>	
-	<<<<	Message-R (containing successful response from target liblwm2m)
+ 
 
 4.3 Loss of a Higher Level Response Packet
+
+
+| Communications Partner A  | Direction           | Communications Partner B              |
+| --------------------------|--------------------:|------------------------:|
+| Message-1                 | >>>>                |                         |
+|                           | <<<<                |Message-R1 (containing successful response for liblwm2m) |
+|Message-R1 is lost, liblwm2m initiates a retransmission  |   |             |
+| Message-1-2               | >>>>                |                         |
+| Message-1-2               | >>>>                | CTRValue (because CTR was wrong)   |
+
 Communications Partner A	Direction	Communications Partner B
 Message-1	>>>>	
 	<<<<	Message-R1 (containing successful response for liblwm2m)
