@@ -56,7 +56,10 @@ CTR is a 40 bit counter, which is maintained in the persistent memory of the com
 Length is a 16 bit counter, describing the number of valid octets in MessagePayload
 MessagePayload is a sequence of Octets, to be used by higher level protocols. It is expanded by cryptographically strong random octets in order to pad messageAndCTR to the AES block length.
 
-2.3 Replay Attacks are defeated by the receiver using the CTR. It must match the value of CTR in the persistent memory of the receiving computer. Exhaustion of CTR or failure to update CTR must result in the deletion of the Pre Shared Key. The user must then re-key both communication partners, which also results in a CTR-reset to 0.
+2.3 Replay Attacks are defeated by the receiver using the CTR. It must match the value of CTR in the persistent memory of the receiving computer. 
+
+Exhaustion of CTR or failure to update CTR must result in the deletion of the Pre Shared Key. The user must then re-key both communication partners, which also results in a CTR-reset to 0.
+
 Upon each successful reception of a message, CTR must be increased by 1.
 
 2.4 Authentication of Messages is provided by recomputing and checking the AES-CBC-Checksum by the receiver.
