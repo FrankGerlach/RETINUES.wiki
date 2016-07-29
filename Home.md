@@ -2,7 +2,7 @@
 
 A Proposal
 
-By Frank Gerlach, EPAM Low Level Programming Department, Minsk, Belarus. This proposal has been created in the Minsk High Tech Park.
+By Frank Gerlach, EPAM Low Level Programming Department, Minsk High Tech Park.
 
 ****This document reflects only the opinion of the inventor and not necessarily the official opinion of EPAM System. ****
 
