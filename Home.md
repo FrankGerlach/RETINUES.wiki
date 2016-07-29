@@ -40,11 +40,11 @@ RandomCtr is a Cryptographically Secure Pseudo-Random Number
 
 InitVector is a cryptographically strong pseudo-random number.
 
-AES-CBC-Checksum(-1)) ::= 0
+`AES-CBC-Checksum(-1)) ::= 0`
 
 messageAndCTR[i] is the i-th AES-sized block of message and replay-defence counter.
 
-messageAndCTR ::= CTR Length MessagePayload
+`messageAndCTR ::= CTR Length MessagePayload`
 
 CTR is a 40 bit counter, which is maintained in the persistent memory of the communications partner. The purpose is to defend against replay attacks. CTR must be increased by one on each successfully received message.
 Length is a 16 bit counter, describing the number of valid octets in MessagePayload
@@ -68,13 +68,13 @@ C)	Communicate wrong CTR value to message sender
 RETINUES will not perform re-sending in case of lost packets. This function will be left to higher level protocols such as lwm2m.
 Datagram types:
 
-3.1) ReadCTR ::= 0x1 // the sender requests the receiver to send the current value of CTR
+3.1) `ReadCTR ::= 0x1` // the sender requests the receiver to send the current value of CTR
 
-3.2) CTRValue ::= 0x2 AES(PSK,CTR) //response datagram with the encrypted 40 bit CTR, right-aligned in the AES ciphertext block.
+3.2) `CTRValue ::= 0x2 AES(PSK,CTR)` //response datagram with the encrypted 40 bit CTR, right-aligned in the AES ciphertext block.
 
 This message must be automatically sent in case of the reception of a datagram with a wrong CTR value.
 
-3.3) Message ::= 0x3 Cryptogram //send a message
+3.3) `Message ::= 0x3 Cryptogram //send a message`
 
 3.	Example Conversations
 
