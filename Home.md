@@ -87,10 +87,10 @@ In the following examples, we assume that both communications partners run the l
 4.1 Successful Message transmission of two messages from A to B
 
 | Communications Partner A  | Direction           | Communications Partner B|
-| ---------------|:-------------:|---------------:|
-| ReadCTR	 | >>>>          |          $1600 |
-| col 2 is       | centered      |            $12 |
-| zebra stripes  | are neat      |             $1 |
+| --------------------------|:-------------------:|------------------------:|
+| ReadCTR	            | >>>>                |                   $1600 |
+| col 2 is                  | centered            |                     $12 |
+| zebra stripes             | are neat            |                      $1 |
 
 Communications Partner A	Direction	Communications Partner B
 ReadCTR		
