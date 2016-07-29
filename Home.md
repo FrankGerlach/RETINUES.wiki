@@ -141,14 +141,14 @@ In many cases it would be appropriate for private users to simply send their cip
 
 In this case the national police agency would create a public key NP_PubKey and publish this key widely. Developers of encrypted communication software and devices will encipher the secret keys with NP_PubKey 
 
-SK_E = RSA( NP_PubKey, SymmetricSessionKey)
+`SK_E = RSA( NP_PubKey, SymmetricSessionKey)`
 
 and include SK_E into the data stream. This allows the national police agency to look into the data stream and detect any illegal activity. The data stream will still be protected against other governments and criminal actors.
 
 In case source and destination of a communications link are in country A and B, the following would be added to data stream:
 
-SK_E_A = RSA( NP_PubKey[A], SymmetricSessionKey)
-SK_E_B = RSA( NP_PubKey[B], SymmetricSessionKey)
+`SK_E_A = RSA( NP_PubKey[A], SymmetricSessionKey)`
+`SK_E_B = RSA( NP_PubKey[B], SymmetricSessionKey)`
 
 This allows the security forces of countries A and B to decrypt the communications and thwart potentially illegal and/or terrorist activity. Commercial secrets are still protected against more than 100 other governments and criminal actors who perform electronic reconnaissance.
 
