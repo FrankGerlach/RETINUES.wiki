@@ -59,7 +59,7 @@ Upon each successful reception of a message, CTR must be increased by 1.
 
 2.4 Authentication of Messages is provided by recomputing and checking the AES-CBC-Checksum by the receiver.
  
-3. Communications Protocol
+# 3. Communications Protocol
 
 The Protocol must achieve several purposes:
 
