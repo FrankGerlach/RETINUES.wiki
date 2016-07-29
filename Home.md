@@ -80,7 +80,7 @@ This message must be automatically sent in case of the reception of a datagram w
 
 3.3) `Message ::= 0x3 Cryptogram //send a message`
 
-3.	Example Conversations
+# 4.	Example Conversations
 
 In the following examples, we assume that both communications partners run the liblwm2m library as the higher level communications system.
 
