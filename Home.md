@@ -86,14 +86,15 @@ In the following examples, we assume that both communications partners run the l
 
 4.1 Successful Message transmission of two messages from A to B
 
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| Communications | Are           | Communications |
+| Partner A      |               | Partner B
+| ---------------|:-------------:|---------------:|
+| ReadCTR	 | >>>>          |          $1600 |
+| col 2 is       | centered      |            $12 |
+| zebra stripes  | are neat      |             $1 |
 
 Communications Partner A	Direction	Communications Partner B
-ReadCTR	>>>>	
+ReadCTR		
 	<<<<	CTRValue
 Message-1	>>>>	
 Message-2	>>>>	
