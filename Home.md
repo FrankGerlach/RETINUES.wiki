@@ -10,8 +10,11 @@ mailto:Frank_Gerlach@epam.com
 
 # 1.	Problem Statement
 Very Small Internet Of Things Devices cannot cope with encryption libraries such as tinydtls, which has already about 20000 lines of C code. There simply is not enough space in memory for this library.
+
 OpenSSL has about 400 000 Lines of Code.
+
 tinyDTLS has about 20000 Lines of Code.
+
 Still, confidentiality, integrity, authenticity and defence against replay attacks must be ensured for all communications between the IoT device and its communication partners.
 The Objective for RETINUES is to consume about 2000 C Lines of Code, including AES.
 
