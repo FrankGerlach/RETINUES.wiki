@@ -2,9 +2,9 @@
 
 A Proposal
 
-By Frank Gerlach, EPAM Low Level Programming Department, Minsk, Belarus
+By Frank Gerlach, EPAM Low Level Programming Department, Minsk, Belarus. This proposal has been created in the Minsk High Tech Park.
 
-****This document reflects only the opinion of the inventor and not necessarily EPAM. ****
+****This document reflects only the opinion of the inventor and not necessarily the official opinion of EPAM System. ****
 
 mailto:Frank_Gerlach@epam.com
 
@@ -43,10 +43,15 @@ Upon each successful reception of a message, CTR must be increased by 1.
 2.4 Authentication of Messages is provided by recomputing and checking the AES-CBC-Checksum by the receiver.
  
 3. Communications Protocol
+
 The Protocol must achieve several purposes:
+
 A)	Communicate CTR to the message sender
+
 B)	Re-synchronize CTR in case of a lost packet
+
 C)	Communicate wrong CTR value to message sender
+
 RETINUES will not perform re-sending in case of lost packets. This function will be left to higher level protocols such as lwm2m.
 Datagram types:
 
