@@ -4,7 +4,7 @@ A Proposal
 
 By Frank Gerlach, EPAM Low Level Programming Department, Minsk, Belarus
 
-**This document reflects only the opinion of the inventor and not necessarily EPAM. **
+****This document reflects only the opinion of the inventor and not necessarily EPAM. ****
 
 mailto:Frank_Gerlach@epam.com
 
