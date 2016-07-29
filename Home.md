@@ -19,6 +19,8 @@ Still, confidentiality, integrity, authenticity and defence against replay attac
 
 The Objective for RETINUES is to consume about 2000 C Lines of Code, including AES.
 
+The KISS (Keep It Simple And Stupid) Principle will also facilitate effective security audits and enable implementors to achieve "total correctness".
+
 # 2.	General Solution
 RETINUES will deliver the same security assurances as SSL/TLS and DTLS, but it will not have any support for asymmetric (RSA, DH, ECC..) cryptography. The problem of symmetric key exchange is left to the end user. The author of this standard considers this not being a major issue, as the concept of symmetric keys is well understood by the general population. Users can used techniques such as Traditional Paper Letters, Secure Manual Courier or GNUpg asymmetric cipher systems to facilitate symmetric key exchange.
 
