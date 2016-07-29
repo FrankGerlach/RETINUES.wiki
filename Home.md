@@ -32,11 +32,11 @@ AES_Ctr(Key, Plaintext) ::= AES(Key,RandomCtr) AES(Key,XOR(Plaintext,RandomCtr+1
 
 RandomCtr is a Cryptographically Secure Pseudo-Random Number
 
-Cryptogram ::= AES_Ctr(PSK,authenticatedMessage)
+`Cryptogram ::= AES_Ctr(PSK,authenticatedMessage)`
 
-authenticatedMessage ::= InitVector messageAndCTR AES-CBC-Checksum
+`authenticatedMessage ::= InitVector messageAndCTR AES-CBC-Checksum`
 
-AES-CBC-Checksum(i)::= AES(InitVector,XOR(messageAndCTR[i],AES-CBC-Checksum(i-1)))
+`AES-CBC-Checksum(i)::= AES(InitVector,XOR(messageAndCTR[i],AES-CBC-Checksum(i-1)))`
 
 InitVector is a cryptographically strong pseudo-random number.
 
