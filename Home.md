@@ -28,7 +28,7 @@ RETINUES will deliver the same security assurances as SSL/TLS and DTLS, but it w
 
 This is done by the following scheme:
 
-AES_Ctr(Key, Plaintext) ::= AES(Key,RandomCtr) AES(Key,XOR(Plaintext,RandomCtr+1)  AES(Key,XOR(Plaintext,RandomCtr+2) …
+`AES_Ctr(Key, Plaintext) ::= AES(Key,RandomCtr) AES(Key,XOR(Plaintext,RandomCtr+1)  AES(Key,XOR(Plaintext,RandomCtr+2) …`
 
 RandomCtr is a Cryptographically Secure Pseudo-Random Number
 
