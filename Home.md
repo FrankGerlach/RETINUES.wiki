@@ -148,6 +148,7 @@ and include SK_E into the data stream. This allows the national police agency to
 In case source and destination of a communications link are in country A and B, the following would be added to data stream:
 
 `SK_E_A = RSA( NP_PubKey[A], SymmetricSessionKey)`
+
 `SK_E_B = RSA( NP_PubKey[B], SymmetricSessionKey)`
 
 This allows the security forces of countries A and B to decrypt the communications and thwart potentially illegal and/or terrorist activity. Commercial secrets are still protected against more than 100 other governments and criminal actors who perform electronic reconnaissance.
