@@ -4,9 +4,11 @@ A Proposal
 
 By Frank Gerlach, EPAM Low Level Programming Department, Minsk High Tech Park.
 
+mailto:Frank_Gerlach@epam.com
+
 ****This document reflects only the opinion of the inventor and not necessarily the official opinion of EPAM System. ****
 
-mailto:Frank_Gerlach@epam.com
+
 
 # 1.	Problem Statement
 Very Small Internet Of Things Devices cannot cope with encryption libraries such as tinydtls, which has already about 20000 lines of C code. There simply is not enough space in memory for this library.
