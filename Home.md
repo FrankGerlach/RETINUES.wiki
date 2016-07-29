@@ -118,15 +118,5 @@ In the following examples, we assume that both communications partners run the l
 |                           | <<<<                |Message-R2 from liblwm2m indicating that message has already been received.|
 |liblwm2m realizes Message1 has been received |   |                         | 
 
-Communications Partner A	Direction	Communications Partner B
-Message-1	>>>>	
-	<<<<	Message-R1 (containing successful response for liblwm2m)
-Message-R1 is lost, liblwm2m initiates a retransmission		
-Message-1-2	>>>>	
-	<<<<	CTRValue (because CTR was wrong)
-Message still looks lost to liblwm2m, another retransmission	>>>>	
-Message-1-3	>>>>	
-	<<<<	Message-R2 from liblwm2m indicating that message has already been received.
-liblwm2m realizes Message1 has been received		
 
 
