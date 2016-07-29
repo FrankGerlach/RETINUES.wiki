@@ -93,17 +93,19 @@ In the following examples, we assume that both communications partners run the l
 | Message-1                 | >>>>                |                         |
 | Message-2                 | >>>>                |                         |
 
-Communications Partner A	Direction	Communications Partner B
-ReadCTR		
-	<<<<	
-Message-1	>>>>	
-Message-2	>>>>	
-		
-
 4.2 Loss of a Packet from A to B
+
+| Communications Partner A  | Direction           | Communications Partner B|
+| --------------------------|--------------------:|------------------------:|
+| Message-1                 | >>>>                |                         |
+| Message-1 is lost, liblwm2m initiates a retransmission|  |                |
+| Message-1-2	            | >>>>                |                         |
+|                           | <<<<                | Message-R (containing successful response from target liblwm2m)|
+
+
 Communications Partner A	Direction	Communications Partner B
-Message-1	>>>>	
-Message-1 is lost, liblwm2m initiates a retransmission	 	
+	
+ 	
 Message-1-2	>>>>	
 	<<<<	Message-R (containing successful response from target liblwm2m)
 
