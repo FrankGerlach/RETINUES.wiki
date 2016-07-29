@@ -29,12 +29,19 @@ RETINUES will deliver the same security assurances as SSL/TLS and DTLS, but it w
 This is done by the following scheme:
 
 AES_Ctr(Key, Plaintext) ::= AES(Key,RandomCtr) AES(Key,XOR(Plaintext,RandomCtr+1)  AES(Key,XOR(Plaintext,RandomCtr+2) …
+
 RandomCtr is a Cryptographically Secure Pseudo-Random Number
+
 Cryptogram ::= AES_Ctr(PSK,authenticatedMessage)
+
 authenticatedMessage ::= InitVector messageAndCTR AES-CBC-Checksum
+
 AES-CBC-Checksum(i)::= AES(InitVector,XOR(messageAndCTR[i],AES-CBC-Checksum(i-1)))
+
 InitVector is a cryptographically strong pseudo-random number.
+
 AES-CBC-Checksum(-1)) ::= 0
+
 messageAndCTR[i] is the i-th AES-sized block of message and replay-defence counter.
 
 messageAndCTR ::= CTR Length MessagePayload
@@ -64,15 +71,17 @@ Datagram types:
 3.1) ReadCTR ::= 0x1 // the sender requests the receiver to send the current value of CTR
 
 3.2) CTRValue ::= 0x2 AES(PSK,CTR) //response datagram with the encrypted 40 bit CTR, right-aligned in the AES ciphertext block.
+
 This message must be automatically sent in case of the reception of a datagram with a wrong CTR value.
+
 3.3) Message ::= 0x3 Cryptogram //send a message
- 
- 
 
 3.	Example Conversations
+
 In the following examples, we assume that both communications partners run the liblwm2m library as the higher level communications system.
 
 4.1 Successful Message transmission of two messages from A to B
+
 Communications Partner A	Direction	Communications Partner B
 ReadCTR	>>>>	
 	<<<<	CTRValue
