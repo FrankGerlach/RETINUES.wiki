@@ -6,6 +6,8 @@ By Frank Gerlach, EPAM Low Level Programming Department, Minsk High Tech Park.
 
 mailto:Frank_Gerlach@epam.com
 
+Version 1.1
+
 ****This document reflects the opinion of the author and not necessarily the official opinion of EPAM Systems. ****
 
 
