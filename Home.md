@@ -77,6 +77,7 @@ B)	Re-synchronize CTR in case of a lost packet
 C)	Communicate wrong CTR value to message sender
 
 RETINUES will not perform re-sending in case of lost packets. This function will be left to higher level protocols such as lwm2m.
+
 Datagram types:
 
 3.1) `ReadCTR ::= 0x1` // the sender requests the receiver to send the current value of CTR
