@@ -8,8 +8,6 @@ mailto:frankgerlach.tai@gmx.de
 
 Version 1.1
 
-****This document reflects the opinion of the author and not necessarily the official opinion of EPAM Systems. ****
-
 
 
 # 1.	Problem Statement
