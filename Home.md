@@ -2,9 +2,9 @@
 
 A Proposal
 
-By Frank Gerlach, EPAM Low Level Programming Department, Minsk High Tech Park.
+By Frank Gerlach
 
-mailto:Frank_Gerlach@epam.com
+mailto:frankgerlach.tai@gmx.de
 
 Version 1.1
 
